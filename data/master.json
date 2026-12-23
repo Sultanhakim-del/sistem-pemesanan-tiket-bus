@@ -1,0 +1,3688 @@
+{
+  "demo": true,
+  "po": [
+    {
+      "kode": "CNU",
+      "nama": "Cahaya Nusantara",
+      "kota_basis": "Jakarta",
+      "kontak": "021-5550101",
+      "faktor_tarif": 110,
+      "rating": 4.7,
+      "aktif": true
+    },
+    {
+      "kode": "HMU",
+      "nama": "Harapan Mulia",
+      "kota_basis": "Semarang",
+      "kontak": "024-5550202",
+      "faktor_tarif": 100,
+      "rating": 4.4,
+      "aktif": true
+    },
+    {
+      "kode": "BTM",
+      "nama": "Bintang Timur",
+      "kota_basis": "Surabaya",
+      "kontak": "031-5550303",
+      "faktor_tarif": 100,
+      "rating": 4.5,
+      "aktif": true
+    },
+    {
+      "kode": "RJP",
+      "nama": "Rajawali Prima",
+      "kota_basis": "Solo",
+      "kontak": "0271-5550404",
+      "faktor_tarif": 90,
+      "rating": 4.1,
+      "aktif": true
+    },
+    {
+      "kode": "LST",
+      "nama": "Lintas Selatan Trans",
+      "kota_basis": "Yogyakarta",
+      "kontak": "0274-5550505",
+      "faktor_tarif": 100,
+      "rating": 4.3,
+      "aktif": true
+    },
+    {
+      "kode": "SMJ",
+      "nama": "Samudra Jaya",
+      "kota_basis": "Malang",
+      "kontak": "0341-5550606",
+      "faktor_tarif": 120,
+      "rating": 4.8,
+      "aktif": true
+    }
+  ],
+  "armada": [
+    {
+      "kode": "ARM-CNU-01",
+      "po": "CNU",
+      "jenis": "Eksekutif",
+      "plat": "B 7037 CN",
+      "nama": "Eksekutif ARM-CNU-01",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-CNU-02",
+      "po": "CNU",
+      "jenis": "Eksekutif",
+      "plat": "B 7074 CN",
+      "nama": "Eksekutif ARM-CNU-02",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-CNU-03",
+      "po": "CNU",
+      "jenis": "Eksekutif",
+      "plat": "B 7111 CN",
+      "nama": "Eksekutif ARM-CNU-03",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-CNU-04",
+      "po": "CNU",
+      "jenis": "Eksekutif",
+      "plat": "B 7148 CN",
+      "nama": "Eksekutif ARM-CNU-04",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-CNU-05",
+      "po": "CNU",
+      "jenis": "Eksekutif",
+      "plat": "B 7185 CN",
+      "nama": "Eksekutif ARM-CNU-05",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-CNU-06",
+      "po": "CNU",
+      "jenis": "Eksekutif",
+      "plat": "B 7222 CN",
+      "nama": "Eksekutif ARM-CNU-06",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-CNU-07",
+      "po": "CNU",
+      "jenis": "VIP",
+      "plat": "B 7259 CN",
+      "nama": "VIP ARM-CNU-07",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Legrest",
+        "Colokan USB",
+        "Selimut",
+        "Makan",
+        "Toilet",
+        "TV / Hiburan"
+      ],
+      "tata_letak": {
+        "baris": 8,
+        "susunan": "2-1",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-CNU-08",
+      "po": "CNU",
+      "jenis": "VIP",
+      "plat": "B 7296 CN",
+      "nama": "VIP ARM-CNU-08",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Legrest",
+        "Colokan USB",
+        "Selimut",
+        "Makan",
+        "Toilet",
+        "TV / Hiburan"
+      ],
+      "tata_letak": {
+        "baris": 8,
+        "susunan": "2-1",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-CNU-09",
+      "po": "CNU",
+      "jenis": "VIP",
+      "plat": "B 7333 CN",
+      "nama": "VIP ARM-CNU-09",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Legrest",
+        "Colokan USB",
+        "Selimut",
+        "Makan",
+        "Toilet",
+        "TV / Hiburan"
+      ],
+      "tata_letak": {
+        "baris": 8,
+        "susunan": "2-1",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-CNU-10",
+      "po": "CNU",
+      "jenis": "VIP",
+      "plat": "B 7370 CN",
+      "nama": "VIP ARM-CNU-10",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Legrest",
+        "Colokan USB",
+        "Selimut",
+        "Makan",
+        "Toilet",
+        "TV / Hiburan"
+      ],
+      "tata_letak": {
+        "baris": 8,
+        "susunan": "2-1",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-CNU-11",
+      "po": "CNU",
+      "jenis": "VIP",
+      "plat": "B 7407 CN",
+      "nama": "VIP ARM-CNU-11",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Legrest",
+        "Colokan USB",
+        "Selimut",
+        "Makan",
+        "Toilet",
+        "TV / Hiburan"
+      ],
+      "tata_letak": {
+        "baris": 8,
+        "susunan": "2-1",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-CNU-12",
+      "po": "CNU",
+      "jenis": "VIP",
+      "plat": "B 7444 CN",
+      "nama": "VIP ARM-CNU-12",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Legrest",
+        "Colokan USB",
+        "Selimut",
+        "Makan",
+        "Toilet",
+        "TV / Hiburan"
+      ],
+      "tata_letak": {
+        "baris": 8,
+        "susunan": "2-1",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-HMU-01",
+      "po": "HMU",
+      "jenis": "Eksekutif",
+      "plat": "H 7481 HM",
+      "nama": "Eksekutif ARM-HMU-01",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-HMU-02",
+      "po": "HMU",
+      "jenis": "Eksekutif",
+      "plat": "H 7518 HM",
+      "nama": "Eksekutif ARM-HMU-02",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-HMU-03",
+      "po": "HMU",
+      "jenis": "Eksekutif",
+      "plat": "H 7555 HM",
+      "nama": "Eksekutif ARM-HMU-03",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-HMU-04",
+      "po": "HMU",
+      "jenis": "Eksekutif",
+      "plat": "H 7592 HM",
+      "nama": "Eksekutif ARM-HMU-04",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-HMU-05",
+      "po": "HMU",
+      "jenis": "Ekonomi",
+      "plat": "H 7629 HM",
+      "nama": "Ekonomi ARM-HMU-05",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-HMU-06",
+      "po": "HMU",
+      "jenis": "Ekonomi",
+      "plat": "H 7666 HM",
+      "nama": "Ekonomi ARM-HMU-06",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-HMU-07",
+      "po": "HMU",
+      "jenis": "Ekonomi",
+      "plat": "H 7703 HM",
+      "nama": "Ekonomi ARM-HMU-07",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-HMU-08",
+      "po": "HMU",
+      "jenis": "Ekonomi",
+      "plat": "H 7740 HM",
+      "nama": "Ekonomi ARM-HMU-08",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-HMU-09",
+      "po": "HMU",
+      "jenis": "Ekonomi",
+      "plat": "H 7777 HM",
+      "nama": "Ekonomi ARM-HMU-09",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-HMU-10",
+      "po": "HMU",
+      "jenis": "Ekonomi",
+      "plat": "H 7814 HM",
+      "nama": "Ekonomi ARM-HMU-10",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-BTM-01",
+      "po": "BTM",
+      "jenis": "Eksekutif",
+      "plat": "L 7851 BT",
+      "nama": "Eksekutif ARM-BTM-01",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-BTM-02",
+      "po": "BTM",
+      "jenis": "Eksekutif",
+      "plat": "L 7888 BT",
+      "nama": "Eksekutif ARM-BTM-02",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-BTM-03",
+      "po": "BTM",
+      "jenis": "Eksekutif",
+      "plat": "L 7925 BT",
+      "nama": "Eksekutif ARM-BTM-03",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-BTM-04",
+      "po": "BTM",
+      "jenis": "Eksekutif",
+      "plat": "L 7962 BT",
+      "nama": "Eksekutif ARM-BTM-04",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-BTM-05",
+      "po": "BTM",
+      "jenis": "Eksekutif",
+      "plat": "L 7999 BT",
+      "nama": "Eksekutif ARM-BTM-05",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-BTM-06",
+      "po": "BTM",
+      "jenis": "Eksekutif",
+      "plat": "L 8036 BT",
+      "nama": "Eksekutif ARM-BTM-06",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-BTM-07",
+      "po": "BTM",
+      "jenis": "Eksekutif",
+      "plat": "L 8073 BT",
+      "nama": "Eksekutif ARM-BTM-07",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-BTM-08",
+      "po": "BTM",
+      "jenis": "Eksekutif",
+      "plat": "L 8110 BT",
+      "nama": "Eksekutif ARM-BTM-08",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-BTM-09",
+      "po": "BTM",
+      "jenis": "Ekonomi",
+      "plat": "L 8147 BT",
+      "nama": "Ekonomi ARM-BTM-09",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-BTM-10",
+      "po": "BTM",
+      "jenis": "Ekonomi",
+      "plat": "L 8184 BT",
+      "nama": "Ekonomi ARM-BTM-10",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-BTM-11",
+      "po": "BTM",
+      "jenis": "Ekonomi",
+      "plat": "L 8221 BT",
+      "nama": "Ekonomi ARM-BTM-11",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-BTM-12",
+      "po": "BTM",
+      "jenis": "Sleeper",
+      "plat": "L 8258 BT",
+      "nama": "Sleeper ARM-BTM-12",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Toilet",
+        "WiFi",
+        "Colokan USB",
+        "Selimut",
+        "Bantal",
+        "Makan",
+        "Snack",
+        "TV / Hiburan"
+      ],
+      "tata_letak": {
+        "baris": 8,
+        "susunan": "1-1",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-BTM-13",
+      "po": "BTM",
+      "jenis": "Sleeper",
+      "plat": "L 8295 BT",
+      "nama": "Sleeper ARM-BTM-13",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Toilet",
+        "WiFi",
+        "Colokan USB",
+        "Selimut",
+        "Bantal",
+        "Makan",
+        "Snack",
+        "TV / Hiburan"
+      ],
+      "tata_letak": {
+        "baris": 8,
+        "susunan": "1-1",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-RJP-01",
+      "po": "RJP",
+      "jenis": "Ekonomi",
+      "plat": "AD 8332 RJ",
+      "nama": "Ekonomi ARM-RJP-01",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-RJP-02",
+      "po": "RJP",
+      "jenis": "Ekonomi",
+      "plat": "AD 8369 RJ",
+      "nama": "Ekonomi ARM-RJP-02",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-RJP-03",
+      "po": "RJP",
+      "jenis": "Ekonomi",
+      "plat": "AD 8406 RJ",
+      "nama": "Ekonomi ARM-RJP-03",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-RJP-04",
+      "po": "RJP",
+      "jenis": "Ekonomi",
+      "plat": "AD 8443 RJ",
+      "nama": "Ekonomi ARM-RJP-04",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-RJP-05",
+      "po": "RJP",
+      "jenis": "Ekonomi",
+      "plat": "AD 8480 RJ",
+      "nama": "Ekonomi ARM-RJP-05",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-RJP-06",
+      "po": "RJP",
+      "jenis": "Ekonomi",
+      "plat": "AD 8517 RJ",
+      "nama": "Ekonomi ARM-RJP-06",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-RJP-07",
+      "po": "RJP",
+      "jenis": "Ekonomi",
+      "plat": "AD 8554 RJ",
+      "nama": "Ekonomi ARM-RJP-07",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-RJP-08",
+      "po": "RJP",
+      "jenis": "Ekonomi",
+      "plat": "AD 8591 RJ",
+      "nama": "Ekonomi ARM-RJP-08",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-RJP-09",
+      "po": "RJP",
+      "jenis": "Ekonomi",
+      "plat": "AD 8628 RJ",
+      "nama": "Ekonomi ARM-RJP-09",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-RJP-10",
+      "po": "RJP",
+      "jenis": "Ekonomi",
+      "plat": "AD 8665 RJ",
+      "nama": "Ekonomi ARM-RJP-10",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-RJP-11",
+      "po": "RJP",
+      "jenis": "Ekonomi",
+      "plat": "AD 8702 RJ",
+      "nama": "Ekonomi ARM-RJP-11",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-RJP-12",
+      "po": "RJP",
+      "jenis": "Ekonomi",
+      "plat": "AD 8739 RJ",
+      "nama": "Ekonomi ARM-RJP-12",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-RJP-13",
+      "po": "RJP",
+      "jenis": "Ekonomi",
+      "plat": "AD 8776 RJ",
+      "nama": "Ekonomi ARM-RJP-13",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-LST-01",
+      "po": "LST",
+      "jenis": "Eksekutif",
+      "plat": "AB 8813 LS",
+      "nama": "Eksekutif ARM-LST-01",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-LST-02",
+      "po": "LST",
+      "jenis": "Eksekutif",
+      "plat": "AB 8850 LS",
+      "nama": "Eksekutif ARM-LST-02",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-LST-03",
+      "po": "LST",
+      "jenis": "Eksekutif",
+      "plat": "AB 8887 LS",
+      "nama": "Eksekutif ARM-LST-03",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-LST-04",
+      "po": "LST",
+      "jenis": "Eksekutif",
+      "plat": "AB 8924 LS",
+      "nama": "Eksekutif ARM-LST-04",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-LST-05",
+      "po": "LST",
+      "jenis": "Eksekutif",
+      "plat": "AB 8961 LS",
+      "nama": "Eksekutif ARM-LST-05",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-LST-06",
+      "po": "LST",
+      "jenis": "Eksekutif",
+      "plat": "AB 8998 LS",
+      "nama": "Eksekutif ARM-LST-06",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-LST-07",
+      "po": "LST",
+      "jenis": "Eksekutif",
+      "plat": "AB 9035 LS",
+      "nama": "Eksekutif ARM-LST-07",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-LST-08",
+      "po": "LST",
+      "jenis": "Eksekutif",
+      "plat": "AB 9072 LS",
+      "nama": "Eksekutif ARM-LST-08",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-LST-09",
+      "po": "LST",
+      "jenis": "Eksekutif",
+      "plat": "AB 9109 LS",
+      "nama": "Eksekutif ARM-LST-09",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-LST-10",
+      "po": "LST",
+      "jenis": "Eksekutif",
+      "plat": "AB 9146 LS",
+      "nama": "Eksekutif ARM-LST-10",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-LST-11",
+      "po": "LST",
+      "jenis": "Eksekutif",
+      "plat": "AB 9183 LS",
+      "nama": "Eksekutif ARM-LST-11",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-LST-12",
+      "po": "LST",
+      "jenis": "Eksekutif",
+      "plat": "AB 9220 LS",
+      "nama": "Eksekutif ARM-LST-12",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-LST-13",
+      "po": "LST",
+      "jenis": "Ekonomi",
+      "plat": "AB 9257 LS",
+      "nama": "Ekonomi ARM-LST-13",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-LST-14",
+      "po": "LST",
+      "jenis": "Ekonomi",
+      "plat": "AB 9294 LS",
+      "nama": "Ekonomi ARM-LST-14",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-LST-15",
+      "po": "LST",
+      "jenis": "Ekonomi",
+      "plat": "AB 9331 LS",
+      "nama": "Ekonomi ARM-LST-15",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-LST-16",
+      "po": "LST",
+      "jenis": "Ekonomi",
+      "plat": "AB 9368 LS",
+      "nama": "Ekonomi ARM-LST-16",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-LST-17",
+      "po": "LST",
+      "jenis": "Ekonomi",
+      "plat": "AB 9405 LS",
+      "nama": "Ekonomi ARM-LST-17",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-LST-18",
+      "po": "LST",
+      "jenis": "Ekonomi",
+      "plat": "AB 9442 LS",
+      "nama": "Ekonomi ARM-LST-18",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-LST-19",
+      "po": "LST",
+      "jenis": "Ekonomi",
+      "plat": "AB 9479 LS",
+      "nama": "Ekonomi ARM-LST-19",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-LST-20",
+      "po": "LST",
+      "jenis": "Ekonomi",
+      "plat": "AB 9516 LS",
+      "nama": "Ekonomi ARM-LST-20",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Colokan USB"
+      ],
+      "tata_letak": {
+        "baris": 10,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-SMJ-01",
+      "po": "SMJ",
+      "jenis": "VIP",
+      "plat": "N 9553 SM",
+      "nama": "VIP ARM-SMJ-01",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Legrest",
+        "Colokan USB",
+        "Selimut",
+        "Makan",
+        "Toilet",
+        "TV / Hiburan"
+      ],
+      "tata_letak": {
+        "baris": 8,
+        "susunan": "2-1",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-SMJ-02",
+      "po": "SMJ",
+      "jenis": "VIP",
+      "plat": "N 9590 SM",
+      "nama": "VIP ARM-SMJ-02",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Legrest",
+        "Colokan USB",
+        "Selimut",
+        "Makan",
+        "Toilet",
+        "TV / Hiburan"
+      ],
+      "tata_letak": {
+        "baris": 8,
+        "susunan": "2-1",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-SMJ-03",
+      "po": "SMJ",
+      "jenis": "VIP",
+      "plat": "N 9627 SM",
+      "nama": "VIP ARM-SMJ-03",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Legrest",
+        "Colokan USB",
+        "Selimut",
+        "Makan",
+        "Toilet",
+        "TV / Hiburan"
+      ],
+      "tata_letak": {
+        "baris": 8,
+        "susunan": "2-1",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-SMJ-04",
+      "po": "SMJ",
+      "jenis": "VIP",
+      "plat": "N 9664 SM",
+      "nama": "VIP ARM-SMJ-04",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Legrest",
+        "Colokan USB",
+        "Selimut",
+        "Makan",
+        "Toilet",
+        "TV / Hiburan"
+      ],
+      "tata_letak": {
+        "baris": 8,
+        "susunan": "2-1",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-SMJ-05",
+      "po": "SMJ",
+      "jenis": "VIP",
+      "plat": "N 9701 SM",
+      "nama": "VIP ARM-SMJ-05",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Legrest",
+        "Colokan USB",
+        "Selimut",
+        "Makan",
+        "Toilet",
+        "TV / Hiburan"
+      ],
+      "tata_letak": {
+        "baris": 8,
+        "susunan": "2-1",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-SMJ-06",
+      "po": "SMJ",
+      "jenis": "VIP",
+      "plat": "N 9738 SM",
+      "nama": "VIP ARM-SMJ-06",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Legrest",
+        "Colokan USB",
+        "Selimut",
+        "Makan",
+        "Toilet",
+        "TV / Hiburan"
+      ],
+      "tata_letak": {
+        "baris": 8,
+        "susunan": "2-1",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-SMJ-07",
+      "po": "SMJ",
+      "jenis": "Sleeper",
+      "plat": "N 9775 SM",
+      "nama": "Sleeper ARM-SMJ-07",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Toilet",
+        "WiFi",
+        "Colokan USB",
+        "Selimut",
+        "Bantal",
+        "Makan",
+        "Snack",
+        "TV / Hiburan"
+      ],
+      "tata_letak": {
+        "baris": 8,
+        "susunan": "1-1",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-SMJ-08",
+      "po": "SMJ",
+      "jenis": "Sleeper",
+      "plat": "N 9812 SM",
+      "nama": "Sleeper ARM-SMJ-08",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Toilet",
+        "WiFi",
+        "Colokan USB",
+        "Selimut",
+        "Bantal",
+        "Makan",
+        "Snack",
+        "TV / Hiburan"
+      ],
+      "tata_letak": {
+        "baris": 8,
+        "susunan": "1-1",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-SMJ-09",
+      "po": "SMJ",
+      "jenis": "Eksekutif",
+      "plat": "N 9849 SM",
+      "nama": "Eksekutif ARM-SMJ-09",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-SMJ-10",
+      "po": "SMJ",
+      "jenis": "Eksekutif",
+      "plat": "N 9886 SM",
+      "nama": "Eksekutif ARM-SMJ-10",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-SMJ-11",
+      "po": "SMJ",
+      "jenis": "Eksekutif",
+      "plat": "N 9923 SM",
+      "nama": "Eksekutif ARM-SMJ-11",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    },
+    {
+      "kode": "ARM-SMJ-12",
+      "po": "SMJ",
+      "jenis": "Eksekutif",
+      "plat": "N 9960 SM",
+      "nama": "Eksekutif ARM-SMJ-12",
+      "status": "AKTIF",
+      "fasilitas": [
+        "AC",
+        "Reclining",
+        "Colokan USB",
+        "Bantal",
+        "Selimut",
+        "Toilet"
+      ],
+      "tata_letak": {
+        "baris": 9,
+        "susunan": "2-2",
+        "nonaktif": []
+      }
+    }
+  ],
+  "rute": [
+    {
+      "kode": "R01",
+      "nama": "Lintas Utara (Tol Trans Jawa)",
+      "kota": [
+        "Jakarta",
+        "Cirebon",
+        "Tegal",
+        "Pekalongan",
+        "Semarang",
+        "Solo",
+        "Madiun",
+        "Surabaya"
+      ]
+    },
+    {
+      "kode": "R02",
+      "nama": "Lintas Selatan",
+      "kota": [
+        "Jakarta",
+        "Purwakarta",
+        "Bandung",
+        "Tasikmalaya",
+        "Purwokerto",
+        "Yogyakarta",
+        "Solo",
+        "Madiun",
+        "Kediri",
+        "Surabaya"
+      ]
+    },
+    {
+      "kode": "R03",
+      "nama": "Jakarta - Malang",
+      "kota": [
+        "Jakarta",
+        "Cirebon",
+        "Tegal",
+        "Pekalongan",
+        "Semarang",
+        "Solo",
+        "Madiun",
+        "Kediri",
+        "Malang"
+      ]
+    },
+    {
+      "kode": "R04",
+      "nama": "Jakarta - Bandung",
+      "kota": [
+        "Jakarta",
+        "Purwakarta",
+        "Bandung"
+      ]
+    },
+    {
+      "kode": "R05",
+      "nama": "Bandung - Semarang",
+      "kota": [
+        "Bandung",
+        "Cirebon",
+        "Tegal",
+        "Pekalongan",
+        "Semarang"
+      ]
+    },
+    {
+      "kode": "R06",
+      "nama": "Surabaya - Jember",
+      "kota": [
+        "Surabaya",
+        "Probolinggo",
+        "Lumajang",
+        "Jember"
+      ]
+    },
+    {
+      "kode": "R07",
+      "nama": "Surabaya - Banyuwangi",
+      "kota": [
+        "Surabaya",
+        "Probolinggo",
+        "Jember",
+        "Banyuwangi"
+      ]
+    },
+    {
+      "kode": "R08",
+      "nama": "Surabaya - Denpasar",
+      "kota": [
+        "Surabaya",
+        "Probolinggo",
+        "Jember",
+        "Banyuwangi",
+        "Denpasar"
+      ]
+    },
+    {
+      "kode": "R09",
+      "nama": "Malang - Denpasar",
+      "kota": [
+        "Malang",
+        "Lumajang",
+        "Jember",
+        "Banyuwangi",
+        "Denpasar"
+      ]
+    },
+    {
+      "kode": "R10",
+      "nama": "Jakarta - Denpasar",
+      "kota": [
+        "Jakarta",
+        "Cirebon",
+        "Tegal",
+        "Pekalongan",
+        "Semarang",
+        "Solo",
+        "Madiun",
+        "Surabaya",
+        "Probolinggo",
+        "Jember",
+        "Banyuwangi",
+        "Denpasar"
+      ]
+    },
+    {
+      "kode": "R11",
+      "nama": "Yogyakarta - Surabaya",
+      "kota": [
+        "Yogyakarta",
+        "Solo",
+        "Madiun",
+        "Kediri",
+        "Surabaya"
+      ]
+    },
+    {
+      "kode": "R12",
+      "nama": "Yogyakarta - Malang",
+      "kota": [
+        "Yogyakarta",
+        "Solo",
+        "Madiun",
+        "Kediri",
+        "Malang"
+      ]
+    },
+    {
+      "kode": "R13",
+      "nama": "Yogyakarta - Denpasar",
+      "kota": [
+        "Yogyakarta",
+        "Solo",
+        "Madiun",
+        "Kediri",
+        "Malang",
+        "Lumajang",
+        "Jember",
+        "Banyuwangi",
+        "Denpasar"
+      ]
+    },
+    {
+      "kode": "R14",
+      "nama": "Tasikmalaya - Semarang",
+      "kota": [
+        "Tasikmalaya",
+        "Purwokerto",
+        "Tegal",
+        "Pekalongan",
+        "Semarang"
+      ]
+    },
+    {
+      "kode": "R15",
+      "nama": "Jakarta - Yogyakarta (Selatan)",
+      "kota": [
+        "Jakarta",
+        "Purwakarta",
+        "Bandung",
+        "Tasikmalaya",
+        "Purwokerto",
+        "Yogyakarta"
+      ]
+    },
+    {
+      "kode": "R16",
+      "nama": "Semarang - Surabaya (Pantura)",
+      "kota": [
+        "Semarang",
+        "Surabaya"
+      ]
+    },
+    {
+      "kode": "R17",
+      "nama": "Surabaya - Malang",
+      "kota": [
+        "Surabaya",
+        "Malang"
+      ]
+    },
+    {
+      "kode": "R18",
+      "nama": "Malang - Jember (Tapal Kuda)",
+      "kota": [
+        "Malang",
+        "Probolinggo",
+        "Lumajang",
+        "Jember"
+      ]
+    },
+    {
+      "kode": "R19",
+      "nama": "Bandung - Denpasar",
+      "kota": [
+        "Bandung",
+        "Tasikmalaya",
+        "Purwokerto",
+        "Yogyakarta",
+        "Solo",
+        "Madiun",
+        "Kediri",
+        "Malang",
+        "Lumajang",
+        "Jember",
+        "Banyuwangi",
+        "Denpasar"
+      ]
+    },
+    {
+      "kode": "R20",
+      "nama": "Jakarta - Semarang (via Purwakarta)",
+      "kota": [
+        "Jakarta",
+        "Purwakarta",
+        "Cirebon",
+        "Tegal",
+        "Pekalongan",
+        "Semarang"
+      ]
+    },
+    {
+      "kode": "R21",
+      "nama": "Tasikmalaya - Cirebon",
+      "kota": [
+        "Tasikmalaya",
+        "Purwokerto",
+        "Cirebon"
+      ]
+    },
+    {
+      "kode": "R22",
+      "nama": "Cirebon - Yogyakarta",
+      "kota": [
+        "Cirebon",
+        "Purwokerto",
+        "Yogyakarta"
+      ]
+    },
+    {
+      "kode": "R23",
+      "nama": "Tegal - Yogyakarta",
+      "kota": [
+        "Tegal",
+        "Pekalongan",
+        "Semarang",
+        "Yogyakarta"
+      ]
+    },
+    {
+      "kode": "R24",
+      "nama": "Kediri - Probolinggo",
+      "kota": [
+        "Kediri",
+        "Malang",
+        "Probolinggo"
+      ]
+    },
+    {
+      "kode": "R25",
+      "nama": "Jakarta - Denpasar (Selatan)",
+      "kota": [
+        "Jakarta",
+        "Purwakarta",
+        "Bandung",
+        "Tasikmalaya",
+        "Purwokerto",
+        "Yogyakarta",
+        "Solo",
+        "Madiun",
+        "Kediri",
+        "Malang",
+        "Lumajang",
+        "Jember",
+        "Banyuwangi",
+        "Denpasar"
+      ]
+    },
+    {
+      "kode": "R26",
+      "nama": "Semarang - Denpasar (Pantura)",
+      "kota": [
+        "Semarang",
+        "Surabaya",
+        "Probolinggo",
+        "Lumajang",
+        "Jember",
+        "Banyuwangi",
+        "Denpasar"
+      ]
+    },
+    {
+      "kode": "R27",
+      "nama": "Jakarta - Jember (via Lumajang)",
+      "kota": [
+        "Jakarta",
+        "Cirebon",
+        "Tegal",
+        "Pekalongan",
+        "Semarang",
+        "Surabaya",
+        "Probolinggo",
+        "Lumajang",
+        "Jember"
+      ]
+    },
+    {
+      "kode": "R28",
+      "nama": "Jakarta - Probolinggo (Selatan)",
+      "kota": [
+        "Jakarta",
+        "Purwakarta",
+        "Bandung",
+        "Tasikmalaya",
+        "Purwokerto",
+        "Yogyakarta",
+        "Solo",
+        "Madiun",
+        "Kediri",
+        "Malang",
+        "Probolinggo"
+      ]
+    }
+  ],
+  "rutin": [
+    {
+      "kode": "J001",
+      "rute": "R04",
+      "berbalik": false,
+      "po": "CNU",
+      "armada": "ARM-CNU-01",
+      "jam": "06:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J002",
+      "rute": "R04",
+      "berbalik": true,
+      "po": "CNU",
+      "armada": "ARM-CNU-02",
+      "jam": "06:30",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J003",
+      "rute": "R04",
+      "berbalik": false,
+      "po": "RJP",
+      "armada": "ARM-RJP-01",
+      "jam": "08:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J004",
+      "rute": "R04",
+      "berbalik": true,
+      "po": "RJP",
+      "armada": "ARM-RJP-02",
+      "jam": "09:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J005",
+      "rute": "R04",
+      "berbalik": false,
+      "po": "CNU",
+      "armada": "ARM-CNU-01",
+      "jam": "13:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J006",
+      "rute": "R04",
+      "berbalik": true,
+      "po": "CNU",
+      "armada": "ARM-CNU-02",
+      "jam": "14:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J007",
+      "rute": "R04",
+      "berbalik": false,
+      "po": "CNU",
+      "armada": "ARM-CNU-07",
+      "jam": "17:00",
+      "hari": [
+        0,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J008",
+      "rute": "R04",
+      "berbalik": true,
+      "po": "CNU",
+      "armada": "ARM-CNU-08",
+      "jam": "18:00",
+      "hari": [
+        0,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J009",
+      "rute": "R04",
+      "berbalik": false,
+      "po": "RJP",
+      "armada": "ARM-RJP-01",
+      "jam": "20:30",
+      "hari": [
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J010",
+      "rute": "R04",
+      "berbalik": true,
+      "po": "RJP",
+      "armada": "ARM-RJP-02",
+      "jam": "21:00",
+      "hari": [
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J011",
+      "rute": "R06",
+      "berbalik": false,
+      "po": "BTM",
+      "armada": "ARM-BTM-01",
+      "jam": "08:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J012",
+      "rute": "R06",
+      "berbalik": true,
+      "po": "BTM",
+      "armada": "ARM-BTM-02",
+      "jam": "09:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J013",
+      "rute": "R06",
+      "berbalik": false,
+      "po": "BTM",
+      "armada": "ARM-BTM-09",
+      "jam": "13:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J014",
+      "rute": "R06",
+      "berbalik": true,
+      "po": "BTM",
+      "armada": "ARM-BTM-10",
+      "jam": "14:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J015",
+      "rute": "R06",
+      "berbalik": false,
+      "po": "RJP",
+      "armada": "ARM-RJP-03",
+      "jam": "19:30",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J016",
+      "rute": "R06",
+      "berbalik": true,
+      "po": "RJP",
+      "armada": "ARM-RJP-04",
+      "jam": "20:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J017",
+      "rute": "R07",
+      "berbalik": false,
+      "po": "BTM",
+      "armada": "ARM-BTM-01",
+      "jam": "20:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J018",
+      "rute": "R07",
+      "berbalik": true,
+      "po": "BTM",
+      "armada": "ARM-BTM-02",
+      "jam": "19:30",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J019",
+      "rute": "R07",
+      "berbalik": false,
+      "po": "SMJ",
+      "armada": "ARM-SMJ-01",
+      "jam": "21:00",
+      "hari": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J020",
+      "rute": "R07",
+      "berbalik": true,
+      "po": "SMJ",
+      "armada": "ARM-SMJ-02",
+      "jam": "21:30",
+      "hari": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J021",
+      "rute": "R08",
+      "berbalik": false,
+      "po": "BTM",
+      "armada": "ARM-BTM-12",
+      "jam": "19:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J022",
+      "rute": "R08",
+      "berbalik": true,
+      "po": "BTM",
+      "armada": "ARM-BTM-13",
+      "jam": "18:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J023",
+      "rute": "R08",
+      "berbalik": false,
+      "po": "SMJ",
+      "armada": "ARM-SMJ-03",
+      "jam": "20:00",
+      "hari": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J024",
+      "rute": "R08",
+      "berbalik": true,
+      "po": "SMJ",
+      "armada": "ARM-SMJ-04",
+      "jam": "19:00",
+      "hari": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J025",
+      "rute": "R09",
+      "berbalik": false,
+      "po": "SMJ",
+      "armada": "ARM-SMJ-07",
+      "jam": "18:30",
+      "hari": [
+        0,
+        2,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J026",
+      "rute": "R09",
+      "berbalik": true,
+      "po": "SMJ",
+      "armada": "ARM-SMJ-08",
+      "jam": "17:30",
+      "hari": [
+        0,
+        2,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J027",
+      "rute": "R10",
+      "berbalik": false,
+      "po": "CNU",
+      "armada": "ARM-CNU-09",
+      "jam": "08:00",
+      "hari": [
+        0,
+        2,
+        4
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J028",
+      "rute": "R10",
+      "berbalik": true,
+      "po": "CNU",
+      "armada": "ARM-CNU-10",
+      "jam": "08:00",
+      "hari": [
+        0,
+        2,
+        4
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J029",
+      "rute": "R10",
+      "berbalik": false,
+      "po": "SMJ",
+      "armada": "ARM-SMJ-05",
+      "jam": "17:00",
+      "hari": [
+        1,
+        3,
+        5
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J030",
+      "rute": "R10",
+      "berbalik": true,
+      "po": "SMJ",
+      "armada": "ARM-SMJ-06",
+      "jam": "17:00",
+      "hari": [
+        1,
+        3,
+        5
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J031",
+      "rute": "R01",
+      "berbalik": false,
+      "po": "CNU",
+      "armada": "ARM-CNU-03",
+      "jam": "16:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J032",
+      "rute": "R01",
+      "berbalik": true,
+      "po": "CNU",
+      "armada": "ARM-CNU-04",
+      "jam": "17:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J033",
+      "rute": "R01",
+      "berbalik": false,
+      "po": "HMU",
+      "armada": "ARM-HMU-01",
+      "jam": "18:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J034",
+      "rute": "R01",
+      "berbalik": true,
+      "po": "HMU",
+      "armada": "ARM-HMU-02",
+      "jam": "18:30",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J035",
+      "rute": "R01",
+      "berbalik": false,
+      "po": "RJP",
+      "armada": "ARM-RJP-05",
+      "jam": "15:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J036",
+      "rute": "R01",
+      "berbalik": true,
+      "po": "RJP",
+      "armada": "ARM-RJP-06",
+      "jam": "15:30",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J037",
+      "rute": "R01",
+      "berbalik": false,
+      "po": "CNU",
+      "armada": "ARM-CNU-11",
+      "jam": "19:30",
+      "hari": [
+        0,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J038",
+      "rute": "R01",
+      "berbalik": true,
+      "po": "CNU",
+      "armada": "ARM-CNU-12",
+      "jam": "19:00",
+      "hari": [
+        0,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J039",
+      "rute": "R02",
+      "berbalik": false,
+      "po": "LST",
+      "armada": "ARM-LST-01",
+      "jam": "14:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J040",
+      "rute": "R02",
+      "berbalik": true,
+      "po": "LST",
+      "armada": "ARM-LST-02",
+      "jam": "15:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J041",
+      "rute": "R02",
+      "berbalik": false,
+      "po": "LST",
+      "armada": "ARM-LST-13",
+      "jam": "17:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J042",
+      "rute": "R02",
+      "berbalik": true,
+      "po": "LST",
+      "armada": "ARM-LST-14",
+      "jam": "16:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J043",
+      "rute": "R03",
+      "berbalik": false,
+      "po": "HMU",
+      "armada": "ARM-HMU-05",
+      "jam": "16:30",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J044",
+      "rute": "R03",
+      "berbalik": true,
+      "po": "HMU",
+      "armada": "ARM-HMU-06",
+      "jam": "16:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J045",
+      "rute": "R03",
+      "berbalik": false,
+      "po": "BTM",
+      "armada": "ARM-BTM-03",
+      "jam": "17:30",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J046",
+      "rute": "R03",
+      "berbalik": true,
+      "po": "BTM",
+      "armada": "ARM-BTM-04",
+      "jam": "17:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J047",
+      "rute": "R05",
+      "berbalik": false,
+      "po": "HMU",
+      "armada": "ARM-HMU-07",
+      "jam": "07:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J048",
+      "rute": "R05",
+      "berbalik": true,
+      "po": "HMU",
+      "armada": "ARM-HMU-08",
+      "jam": "12:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J049",
+      "rute": "R05",
+      "berbalik": false,
+      "po": "RJP",
+      "armada": "ARM-RJP-07",
+      "jam": "19:00",
+      "hari": [
+        0,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J050",
+      "rute": "R05",
+      "berbalik": true,
+      "po": "RJP",
+      "armada": "ARM-RJP-08",
+      "jam": "20:00",
+      "hari": [
+        0,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J051",
+      "rute": "R11",
+      "berbalik": false,
+      "po": "LST",
+      "armada": "ARM-LST-03",
+      "jam": "07:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J052",
+      "rute": "R11",
+      "berbalik": true,
+      "po": "LST",
+      "armada": "ARM-LST-04",
+      "jam": "13:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J053",
+      "rute": "R11",
+      "berbalik": false,
+      "po": "RJP",
+      "armada": "ARM-RJP-03",
+      "jam": "10:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J054",
+      "rute": "R11",
+      "berbalik": true,
+      "po": "RJP",
+      "armada": "ARM-RJP-04",
+      "jam": "09:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J055",
+      "rute": "R11",
+      "berbalik": false,
+      "po": "BTM",
+      "armada": "ARM-BTM-05",
+      "jam": "21:00",
+      "hari": [
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J056",
+      "rute": "R11",
+      "berbalik": true,
+      "po": "BTM",
+      "armada": "ARM-BTM-06",
+      "jam": "20:30",
+      "hari": [
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J057",
+      "rute": "R12",
+      "berbalik": false,
+      "po": "LST",
+      "armada": "ARM-LST-15",
+      "jam": "09:30",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J058",
+      "rute": "R12",
+      "berbalik": true,
+      "po": "LST",
+      "armada": "ARM-LST-16",
+      "jam": "10:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J059",
+      "rute": "R12",
+      "berbalik": false,
+      "po": "SMJ",
+      "armada": "ARM-SMJ-09",
+      "jam": "20:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J060",
+      "rute": "R12",
+      "berbalik": true,
+      "po": "SMJ",
+      "armada": "ARM-SMJ-10",
+      "jam": "19:30",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J061",
+      "rute": "R13",
+      "berbalik": false,
+      "po": "LST",
+      "armada": "ARM-LST-05",
+      "jam": "12:00",
+      "hari": [
+        1,
+        3,
+        5
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J062",
+      "rute": "R13",
+      "berbalik": true,
+      "po": "LST",
+      "armada": "ARM-LST-06",
+      "jam": "12:00",
+      "hari": [
+        1,
+        3,
+        5
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J063",
+      "rute": "R14",
+      "berbalik": false,
+      "po": "HMU",
+      "armada": "ARM-HMU-09",
+      "jam": "06:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J064",
+      "rute": "R14",
+      "berbalik": true,
+      "po": "HMU",
+      "armada": "ARM-HMU-10",
+      "jam": "13:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J065",
+      "rute": "R15",
+      "berbalik": false,
+      "po": "LST",
+      "armada": "ARM-LST-07",
+      "jam": "19:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J066",
+      "rute": "R15",
+      "berbalik": true,
+      "po": "LST",
+      "armada": "ARM-LST-08",
+      "jam": "18:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J067",
+      "rute": "R15",
+      "berbalik": false,
+      "po": "RJP",
+      "armada": "ARM-RJP-05",
+      "jam": "20:00",
+      "hari": [
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J068",
+      "rute": "R15",
+      "berbalik": true,
+      "po": "RJP",
+      "armada": "ARM-RJP-06",
+      "jam": "19:30",
+      "hari": [
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J069",
+      "rute": "R16",
+      "berbalik": false,
+      "po": "HMU",
+      "armada": "ARM-HMU-03",
+      "jam": "08:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J070",
+      "rute": "R16",
+      "berbalik": true,
+      "po": "HMU",
+      "armada": "ARM-HMU-04",
+      "jam": "08:30",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J071",
+      "rute": "R16",
+      "berbalik": false,
+      "po": "RJP",
+      "armada": "ARM-RJP-09",
+      "jam": "21:00",
+      "hari": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J072",
+      "rute": "R16",
+      "berbalik": true,
+      "po": "RJP",
+      "armada": "ARM-RJP-10",
+      "jam": "21:30",
+      "hari": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J073",
+      "rute": "R17",
+      "berbalik": false,
+      "po": "BTM",
+      "armada": "ARM-BTM-06",
+      "jam": "06:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J074",
+      "rute": "R17",
+      "berbalik": true,
+      "po": "BTM",
+      "armada": "ARM-BTM-05",
+      "jam": "07:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J075",
+      "rute": "R17",
+      "berbalik": false,
+      "po": "SMJ",
+      "armada": "ARM-SMJ-09",
+      "jam": "15:00",
+      "hari": [
+        0,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J076",
+      "rute": "R17",
+      "berbalik": true,
+      "po": "SMJ",
+      "armada": "ARM-SMJ-11",
+      "jam": "16:00",
+      "hari": [
+        0,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J077",
+      "rute": "R18",
+      "berbalik": false,
+      "po": "SMJ",
+      "armada": "ARM-SMJ-10",
+      "jam": "09:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J078",
+      "rute": "R18",
+      "berbalik": true,
+      "po": "SMJ",
+      "armada": "ARM-SMJ-12",
+      "jam": "10:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J079",
+      "rute": "R19",
+      "berbalik": false,
+      "po": "LST",
+      "armada": "ARM-LST-09",
+      "jam": "10:00",
+      "hari": [
+        0,
+        2,
+        4
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J080",
+      "rute": "R19",
+      "berbalik": true,
+      "po": "LST",
+      "armada": "ARM-LST-10",
+      "jam": "10:00",
+      "hari": [
+        0,
+        2,
+        4
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J081",
+      "rute": "R20",
+      "berbalik": false,
+      "po": "HMU",
+      "armada": "ARM-HMU-03",
+      "jam": "21:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J082",
+      "rute": "R20",
+      "berbalik": true,
+      "po": "HMU",
+      "armada": "ARM-HMU-04",
+      "jam": "20:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J083",
+      "rute": "R21",
+      "berbalik": false,
+      "po": "RJP",
+      "armada": "ARM-RJP-07",
+      "jam": "07:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J084",
+      "rute": "R21",
+      "berbalik": true,
+      "po": "RJP",
+      "armada": "ARM-RJP-11",
+      "jam": "13:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J085",
+      "rute": "R22",
+      "berbalik": false,
+      "po": "LST",
+      "armada": "ARM-LST-17",
+      "jam": "08:00",
+      "hari": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J086",
+      "rute": "R22",
+      "berbalik": true,
+      "po": "LST",
+      "armada": "ARM-LST-18",
+      "jam": "14:00",
+      "hari": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J087",
+      "rute": "R23",
+      "berbalik": false,
+      "po": "HMU",
+      "armada": "ARM-HMU-07",
+      "jam": "22:00",
+      "hari": [
+        1,
+        3,
+        5
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J088",
+      "rute": "R23",
+      "berbalik": true,
+      "po": "HMU",
+      "armada": "ARM-HMU-08",
+      "jam": "21:00",
+      "hari": [
+        1,
+        3,
+        5
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J089",
+      "rute": "R24",
+      "berbalik": false,
+      "po": "SMJ",
+      "armada": "ARM-SMJ-09",
+      "jam": "08:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J090",
+      "rute": "R24",
+      "berbalik": true,
+      "po": "SMJ",
+      "armada": "ARM-SMJ-11",
+      "jam": "08:30",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J091",
+      "rute": "R25",
+      "berbalik": false,
+      "po": "LST",
+      "armada": "ARM-LST-11",
+      "jam": "08:00",
+      "hari": [
+        1,
+        3,
+        5
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J092",
+      "rute": "R25",
+      "berbalik": true,
+      "po": "LST",
+      "armada": "ARM-LST-12",
+      "jam": "08:00",
+      "hari": [
+        1,
+        3,
+        5
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J093",
+      "rute": "R26",
+      "berbalik": false,
+      "po": "BTM",
+      "armada": "ARM-BTM-07",
+      "jam": "14:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J094",
+      "rute": "R26",
+      "berbalik": true,
+      "po": "BTM",
+      "armada": "ARM-BTM-08",
+      "jam": "14:00",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J095",
+      "rute": "R27",
+      "berbalik": false,
+      "po": "CNU",
+      "armada": "ARM-CNU-05",
+      "jam": "06:00",
+      "hari": [
+        1,
+        3,
+        5
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J096",
+      "rute": "R27",
+      "berbalik": true,
+      "po": "CNU",
+      "armada": "ARM-CNU-06",
+      "jam": "06:00",
+      "hari": [
+        1,
+        3,
+        5
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J097",
+      "rute": "R28",
+      "berbalik": false,
+      "po": "LST",
+      "armada": "ARM-LST-19",
+      "jam": "07:30",
+      "hari": [
+        0,
+        2,
+        4
+      ],
+      "aktif": true
+    },
+    {
+      "kode": "J098",
+      "rute": "R28",
+      "berbalik": true,
+      "po": "LST",
+      "armada": "ARM-LST-20",
+      "jam": "07:30",
+      "hari": [
+        0,
+        2,
+        4
+      ],
+      "aktif": true
+    }
+  ],
+  "admin": [
+    {
+      "username": "admin",
+      "nama": "Administrator",
+      "garam": "962da9ee090697186c5746c81e64f0fe",
+      "hash": "3e21932f789e99f32573a68738d8dbd771d0d00b140a7b26bb263d1ed4826dd5"
+    }
+  ],
+  "pelanggan": [
+    {
+      "nama": "Rani Kusuma",
+      "telepon": "081200000001",
+      "email": "rani@contoh.id"
+    },
+    {
+      "nama": "Budi Santoso",
+      "telepon": "081200000002",
+      "email": ""
+    },
+    {
+      "nama": "Siti Rahma",
+      "telepon": "081200000003",
+      "email": "siti@contoh.id"
+    },
+    {
+      "nama": "Agus Wijaya",
+      "telepon": "081200000004",
+      "email": ""
+    },
+    {
+      "nama": "Dewi Lestari",
+      "telepon": "081200000005",
+      "email": "dewi@contoh.id"
+    },
+    {
+      "nama": "Hendra Putra",
+      "telepon": "081200000006",
+      "email": ""
+    },
+    {
+      "nama": "Maya Anggraini",
+      "telepon": "081200000007",
+      "email": ""
+    },
+    {
+      "nama": "Fajar Nugroho",
+      "telepon": "081200000008",
+      "email": "fajar@contoh.id"
+    },
+    {
+      "nama": "Lina Marlina",
+      "telepon": "081200000009",
+      "email": ""
+    },
+    {
+      "nama": "Tono Wibowo",
+      "telepon": "081200000010",
+      "email": ""
+    },
+    {
+      "nama": "sultan hakim",
+      "telepon": "085733869542",
+      "email": ""
+    },
+    {
+      "nama": "sultan hakim",
+      "telepon": "08733869542",
+      "email": ""
+    }
+  ],
+  "sandi_pelanggan": {
+    "081200000001": {
+      "garam": "2f2292a072e2168e4163f19265cd759d",
+      "hash": "37618cf2caea17b9d2527b2b1f397088749968d284bcb41a900db192faa3328c"
+    },
+    "08733869542": {
+      "garam": "02ac60abcd2e2309463354b0739b6f9e",
+      "hash": "eb4819cd0f9bdcba4ad1335c79a0a60c575df9333bb8a6cc68f06f20e3a7cfe7"
+    },
+    "085733869542": {
+      "garam": "551633847d26ac9cb63418859cc30a52",
+      "hash": "1c1cf4b5e7de6a954ba8fbb0fe4b0f276884b6cd86132a84cbf4a25ef51321ca"
+    }
+  }
+}

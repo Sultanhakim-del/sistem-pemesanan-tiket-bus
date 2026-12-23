@@ -1,0 +1,66 @@
+[
+  {
+    "kode_booking": "BK0001",
+    "status": "AKTIF",
+    "potongan_refund": 0,
+    "nominal_refund": 0,
+    "pelanggan": {
+      "nama": "Rani Kusuma",
+      "telepon": "081200000001",
+      "email": "rani@contoh.id"
+    },
+    "kota_naik": "Surabaya",
+    "kota_turun": "Jember",
+    "metode_bayar": "Transfer Bank (Virtual Account)",
+    "waktu_pesan": "2026-12-18 19:50",
+    "waktu_batal": null,
+    "items": [
+      {
+        "kode_jadwal": "J019-20261219",
+        "kode_tiket": "J019-20261219-1A",
+        "kursi": "1A",
+        "nama_penumpang": "Rani Kusuma",
+        "harga": 187500
+      },
+      {
+        "kode_jadwal": "J019-20261219",
+        "kode_tiket": "J019-20261219-1B",
+        "kursi": "1B",
+        "nama_penumpang": "Dimas Kusuma",
+        "harga": 187500
+      }
+    ]
+  },
+  {
+    "kode_booking": "BK0002",
+    "status": "AKTIF",
+    "potongan_refund": 0,
+    "nominal_refund": 0,
+    "pelanggan": {
+      "nama": "Rani Kusuma",
+      "telepon": "081200000001",
+      "email": "rani@contoh.id"
+    },
+    "kota_naik": "Surabaya",
+    "kota_turun": "Jember",
+    "metode_bayar": "Transfer Bank (Virtual Account)",
+    "waktu_pesan": "2026-12-23 00:48",
+    "waktu_batal": null,
+    "items": [
+      {
+        "kode_jadwal": "J019-20261224",
+        "kode_tiket": "J019-20261224-1A",
+        "kursi": "1A",
+        "nama_penumpang": "Rani Kusuma",
+        "harga": 187500
+      },
+      {
+        "kode_jadwal": "J019-20261224",
+        "kode_tiket": "J019-20261224-1B",
+        "kursi": "1B",
+        "nama_penumpang": "Dimas Kusuma",
+        "harga": 187500
+      }
+    ]
+  }
+]
